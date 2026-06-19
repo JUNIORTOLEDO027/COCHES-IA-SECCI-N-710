@@ -1,0 +1,65 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.product-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.car-image {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.car-image:hover {
+    transform: scale(1.03);
+}
+
+.color-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.color-option {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 4px solid white;
+    box-shadow: 0 0 0 3px #ddd;
+    transition: .3s;
+}
+
+.color-option:hover,
+.color-option.active {
+    transform: scale(1.15);
+    border-color: #222;
+    box-shadow: 0 0 0 4px #666;
+}
+
+.btn-dark {
+    border: none;
+    background: #111;
+}
+
+.btn-dark:hover {
+    background: #000;
+}
+
+.modal-body img {
+    max-height: 600px;
+}
